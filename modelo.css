@@ -1,0 +1,389 @@
+/* Página Modelo educativo - estilos propios */
+
+/* Todos los textos centrados en la página modelo */
+.modelo-page .section .container {
+  text-align: center;
+}
+
+.modelo-page .section .section-headline,
+.modelo-page .section .section-intro {
+  text-align: center;
+}
+
+/* Centrar el bloque del párrafo en sección oscura (Modelo EPA) */
+.modelo-page .section-dark .section-intro {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modelo-page .section-headline-justify {
+  text-align: center;
+}
+
+.modelo-page .modelo-hero .hero-eyebrow {
+  color: var(--color-accent);
+}
+
+.modelo-page .modelo-hero .hero-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.25;
+}
+
+.modelo-page .modelo-hero .hero-text-light {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1.1rem;
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+}
+
+.modelo-page .hero-subtitle-standalone {
+  margin-bottom: 1rem;
+}
+
+.modelo-page .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.btn-hero-outline {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  border: 2px solid #fff;
+  color: #fff;
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-hero-outline:hover {
+  background: #fff;
+  color: var(--color-primary);
+}
+
+.modelo-page .section-headline-dark {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+/* Título justificado */
+.section-headline-justify {
+  text-align: justify;
+}
+
+/* Mismos márgenes: título y párrafo usan todo el ancho del contenedor */
+.modelo-section-valor .section-headline,
+.modelo-section-valor .section-intro-full {
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.modelo-section-valor .section-intro-full {
+  margin-bottom: 0;
+}
+
+.modelo-section-valor .intro-uppercase {
+  text-transform: uppercase;
+}
+
+/* Bloques de características (Solución todo-en-uno) */
+.modelo-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.modelo-feature-block {
+  padding: 1.75rem;
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+}
+
+.modelo-feature-block:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(234, 88, 12, 0.1);
+}
+
+.modelo-feature-icon {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.modelo-feature-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 0.75rem;
+}
+
+.modelo-feature-block p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+/* Pilares en sección clara (El Método) */
+.modelo-pilares-light {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.modelo-pilar-block {
+  padding: 1.75rem;
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modelo-pilar-block:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(234, 88, 12, 0.1);
+}
+
+.modelo-pilar-num {
+  display: block;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  line-height: 1;
+}
+
+.modelo-pilar-block-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 0.5rem;
+}
+
+.modelo-pilar-block p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+/* Lista de adaptabilidad (sección oscura) */
+.modelo-page .section-dark .modelo-adapt-list {
+  list-style: none;
+  padding: 0;
+  margin: 2rem auto 0;
+  max-width: 720px;
+  text-align: left;
+}
+
+.modelo-page .section-dark .modelo-adapt-list li {
+  position: relative;
+  padding: 1rem 0 1rem 3rem;
+  margin-bottom: 0.5rem;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1rem;
+  line-height: 1.6;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.modelo-page .section-dark .modelo-adapt-list li:last-child {
+  border-bottom: none;
+}
+
+.adapt-icon {
+  position: absolute;
+  left: 0;
+  top: 1rem;
+  font-size: 1.5rem;
+}
+
+.modelo-page .section-dark .modelo-adapt-list strong {
+  color: #fff;
+}
+
+/* Tarjetas de impacto */
+.modelo-impact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.modelo-impact-card {
+  padding: 1.75rem;
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modelo-impact-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(234, 88, 12, 0.1);
+}
+
+.modelo-impact-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 0.5rem;
+}
+
+.modelo-impact-card p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.modelo-impact-cierre {
+  max-width: 560px;
+  margin: 2.5rem auto 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  font-style: italic;
+  text-align: center;
+}
+
+/* FAQ en sección oscura */
+.modelo-page .section-dark .faq-list {
+  max-width: 720px;
+  margin: 2rem auto 0;
+  text-align: left;
+}
+
+.modelo-page .section-dark .faq-item {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.modelo-page .section-dark .faq-item:last-child {
+  border-bottom: none;
+}
+
+.modelo-page .section-dark .faq-question {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+
+.modelo-page .section-dark .faq-answer {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Formulario modelo */
+.modelo-form {
+  max-width: 480px;
+  margin: 2rem auto 0;
+  text-align: left;
+}
+
+.modelo-form .form-row {
+  margin-bottom: 1rem;
+}
+
+/* Tres pilares (Metodología EPA - sección oscura, mantener por si se usa en plataforma) */
+.modelo-pilares {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.modelo-pilar {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.modelo-pilar-icon {
+  display: block;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.modelo-pilar-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.modelo-pilar p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Botones de cierre */
+.modelo-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.btn-outline-light {
+  display: inline-block;
+  padding: 0.9rem 1.75rem;
+  border: 2px solid #fff;
+  color: #fff;
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline-light:hover {
+  background: #fff;
+  color: var(--color-primary);
+}
+
+@media (max-width: 600px) {
+  .modelo-features,
+  .modelo-pilares,
+  .modelo-pilares-light,
+  .modelo-impact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .modelo-page .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .modelo-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .modelo-cta-buttons .btn {
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+  }
+}

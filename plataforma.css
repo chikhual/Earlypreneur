@@ -1,0 +1,86 @@
+/* Página Plataforma digital - estilos propios */
+
+.plataforma-page .plataforma-hero .hero-text-light {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1.1rem;
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+}
+
+.plataforma-page .hero-subtitle-standalone {
+  margin-bottom: 1rem;
+}
+
+.plataforma-page .section-headline-dark {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.plataforma-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.plataforma-card {
+  padding: 1.75rem;
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plataforma-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(234, 88, 12, 0.1);
+}
+
+.plataforma-card .eyebrow {
+  margin-bottom: 0.75rem;
+}
+
+.plataforma-card p {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.plataforma-card p:last-child {
+  margin-bottom: 0;
+}
+
+.plataforma-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.plataforma-contact-block .eyebrow-light {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.plataforma-contact-block .section-intro-light {
+  margin: 0;
+}
+
+.plataforma-form {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.plataforma-form .btn-light {
+  color: var(--color-primary);
+}
+
+.section-dark .plataforma-form label {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+@media (max-width: 600px) {
+  .plataforma-cards {
+    grid-template-columns: 1fr;
+  }
+}
