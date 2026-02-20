@@ -36,10 +36,9 @@
   <main>
     <section id="inicio" class="hero">
       <div class="hero-inner container">
-        <p class="hero-eyebrow">CONVOCATORIA ABIERTA 2026</p>
-        <h1 class="hero-title">¡POSTULA TU INSTITUCIÓN!</h1>
-        <h2 class="hero-subtitle">Y únete al movimiento que está <strong>reescribiendo la educación</strong> para emprendimiento.</h2>
-        <a href="#contacto" class="btn btn-hero">VER MÁS</a>
+        <h1 class="hero-title">¡CONVIERTE A TU INSTITUCIÓN EN UN REFERENTE!</h1>
+        <h2 class="hero-subtitle">Únete al movimiento que está llevando el espíritu emprendedor a las aulas. Sin fricción, sin teoría aburrida y con impacto real.</h2>
+        <a href="#contacto-form" class="btn btn-hero">INVITAR A MI COLEGIO</a>
       </div>
     </section>
 
@@ -82,9 +81,12 @@
 
     <section class="section section-light" id="contacto">
       <div class="container">
-        <p class="eyebrow">CONVOCATORIA ABIERTA ENERO 2026</p>
-        <p class="section-intro">Postula a tu institución para unirte al movimiento que une <strong>innovación, tecnología y propósito humano</strong>.</p>
-        <form class="contact-form">
+        <div class="contacto-cta">
+          <h2 class="contacto-cta-title">¡CONVIERTE A TU INSTITUCIÓN EN UN REFERENTE!</h2>
+          <p class="contacto-cta-text">Únete al movimiento que está llevando el espíritu emprendedor a las aulas. Sin fricción, sin teoría aburrida y con impacto real.</p>
+          <a href="#contacto-form" class="btn btn-primary contacto-cta-btn">INVITAR A MI COLEGIO</a>
+        </div>
+        <form id="contacto-form" class="contact-form">
           <div class="form-row">
             <label for="nombre">Nombre *</label>
             <input type="text" id="nombre" name="nombre" required>
@@ -108,23 +110,17 @@
 
     <section class="section section-events">
       <div class="container">
-        <p class="eyebrow">PRÓXIMOS EVENTOS</p>
+        <h2 class="events-section-title">PRÓXIMOS EVENTOS</h2>
         <p class="section-intro">Giras, conferencias y encuentros donde líderes descubren cómo llevar la innovación y el emprendimiento al aula.</p>
-        <div class="events-grid">
-          <article class="event-card">
-            <h4>ALTOS DE JALISCO</h4>
-            <p class="event-date">23 de octubre</p>
-          </article>
-          <article class="event-card">
-            <h4>CANCÚN, QRO.</h4>
-            <p class="event-date">6 de noviembre</p>
-          </article>
-          <article class="event-card">
-            <h4>QUERÉTARO, QRO.</h4>
-            <p class="event-date">27 de noviembre</p>
+        <div class="event-featured">
+          <img src="assets/images/eventos/cruce2pm-poster.png" alt="Conferencias CRUCE2PM - 27 y 28 de marzo 2026, CEART Mexicali" class="event-poster">
+          <article class="event-card event-card-centered">
+            <h4>CRUCE2PM</h4>
+            <p class="event-date">27 y 28 de marzo</p>
+            <p class="event-venue">CEART, Mexicali B.C.</p>
           </article>
         </div>
-        <a href="#contacto" class="btn btn-outline">REALIZAR REGISTRO</a>
+        <div class="events-cta-wrap"><a href="#contacto" class="btn btn-outline">ASISTIR</a></div>
       </div>
     </section>
   </main>
@@ -132,7 +128,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <nav class="footer-links">
-        <a href="#">Aviso legal</a>
+        <a href="aviso-privacidad.html">Aviso legal</a>
         <a href="#">Términos y condiciones</a>
         <a href="politica-cookies.html">Políticas de cookies</a>
       </nav>

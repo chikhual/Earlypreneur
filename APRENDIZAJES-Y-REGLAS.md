@@ -12,6 +12,7 @@ mi-pagina-web/
 ├── modelo.html             # Página MODELO (modelo educativo EPA®)
 ├── plataforma.html         # Página PLATAFORMA (mismo contenido que modelo actualmente)
 ├── politica-cookies.html   # Política de Cookies (legal)
+├── aviso-privacidad.html   # Aviso de Privacidad / Aviso legal
 ├── styles.css              # Estilos globales (header, footer, botones, colores)
 ├── modelo.css               # Estilos de la página Modelo (y Plataforma)
 ├── legal.css                # Estilos de páginas legales (cookies, futuro: aviso privacidad, términos)
@@ -60,7 +61,7 @@ mi-pagina-web/
 
 ## 5. Footer (todas las páginas)
 
-- **Aviso legal:** por ahora `href="#"` (pendiente de página).
+- **Aviso legal:** `href="aviso-privacidad.html"` (Aviso de Privacidad).
 - **Términos y condiciones:** por ahora `href="#"` (pendiente de página).
 - **Políticas de cookies:** `href="politica-cookies.html"`.
 - **Copyright:** "© 2025 EARLYPRENEUR. Todos los derechos reservados."
@@ -119,7 +120,7 @@ mi-pagina-web/
 
 ## 9. Pendientes / ideas futuras
 
-- Páginas para **Aviso legal** y **Términos y condiciones** (enlazadas desde el footer).
+- Página para **Términos y condiciones** (enlazar desde el footer). Aviso legal ya creado (aviso-privacidad.html).
 - Enlace real para **"Descargar Programa Académico"** en modelo.html (ahora `href="#"`).
 - Diferenciar contenido de **plataforma.html** respecto a modelo.html si se desea una página PLATAFORMA distinta.
 

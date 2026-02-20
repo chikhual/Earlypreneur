@@ -31,6 +31,20 @@
   margin: 2rem 0 0.75rem;
 }
 
+.legal-article h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 1.5rem 0 0.5rem;
+}
+
+.legal-placeholder {
+  background: #fef3c7;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  font-style: italic;
+}
+
 .legal-article h2:first-of-type {
   margin-top: 1.5rem;
 }

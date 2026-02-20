@@ -155,16 +155,27 @@ body {
 /* Hero */
 .hero {
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background: var(--color-primary) url("assets/images/hero/hero-inicio.png") center / cover no-repeat;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 6rem 1.5rem 4rem;
   text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  pointer-events: none;
 }
 
 .hero-inner {
   max-width: 800px;
+  position: relative;
+  z-index: 1;
 }
 
 .hero-eyebrow {
@@ -174,6 +185,7 @@ body {
   text-transform: uppercase;
   color: var(--color-accent);
   margin: 0 0 1rem;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
 }
 
 .hero-title {
@@ -183,14 +195,16 @@ body {
   letter-spacing: -0.02em;
   color: #fff;
   margin: 0 0 1.25rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
 }
 
 .hero-subtitle {
   font-size: clamp(1.1rem, 2.5vw, 1.35rem);
   font-weight: 400;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.95);
   margin: 0 0 2rem;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
 }
 
 .hero-subtitle strong {
@@ -255,8 +269,9 @@ body {
   font-size: 1.1rem;
   color: var(--color-text-muted);
   max-width: 720px;
-  margin: 0 0 2.5rem;
+  margin: 0 auto 2.5rem;
   line-height: 1.65;
+  text-align: center;
 }
 
 .section-intro-wide {
@@ -285,7 +300,9 @@ body {
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  margin: 0 0 1.25rem;
+  margin: 0 auto 1.25rem;
+  max-width: 720px;
+  text-align: center;
 }
 
 .section-dark .section-headline {
@@ -383,9 +400,39 @@ body {
   transform: translateY(-2px);
 }
 
+/* Bloque CTA contacto (título + texto + botón) */
+.contacto-cta {
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.contacto-cta-title {
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+  line-height: 1.25;
+}
+
+.contacto-cta-text {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  margin: 0 0 1.5rem;
+  text-align: justify;
+}
+
+.contacto-cta-btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
 /* Formulario */
 .contact-form {
   max-width: 520px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
@@ -440,11 +487,53 @@ body {
 }
 
 /* Eventos */
+.events-section-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.events-cta-wrap {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
 .events-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.5rem;
   margin-bottom: 2rem;
+}
+
+.event-featured {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+}
+
+.event-poster {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: 208px;
+  height: auto;
+  border-radius: var(--radius);
+  margin: 0;
+  display: block;
+  border: 1px solid #e2e8f0;
+}
+
+.event-featured .event-card {
+  flex: 1 1 260px;
+  min-width: 0;
 }
 
 .event-card {
@@ -453,6 +542,10 @@ body {
   border: 2px solid #e2e8f0;
   border-radius: var(--radius);
   transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.event-card-centered {
+  text-align: center;
 }
 
 .event-card:hover {
@@ -468,10 +561,26 @@ body {
   color: var(--color-text);
 }
 
+.event-card-centered h4 {
+  font-size: 1.2rem;
+}
+
 .event-date {
   font-size: 0.95rem;
   color: var(--color-text-muted);
+  margin: 0 0 0.25rem;
+}
+
+.event-venue {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
   margin: 0;
+}
+
+@media (max-width: 480px) {
+  .event-featured {
+    flex-direction: column;
+  }
 }
 
 /* Footer */
